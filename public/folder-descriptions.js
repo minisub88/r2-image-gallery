@@ -154,9 +154,24 @@ window.FOLDER_DESCRIPTIONS = {
     description: "⚠️공사중⚠️"
   },
 
+  "HH/BG": {
+    title: "배경 이미지",
+    description: "배경, 사물, 특정 현상 이미지입니다."
+  },
+  
+  "HH/CS": {
+    title: "기타",
+    description: "시작 상황, 소개글 전용 이미지입니다. 열람을 추천하지 않습니다."
+  },
+  
   "HH/HN": {
     title: "힐다",
     description: "지배인"
+  },
+
+  "HH/UN": {
+    title: "당신",
+    description: "손님"
   },
 
   "DD": {
