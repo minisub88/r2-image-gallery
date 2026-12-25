@@ -174,6 +174,21 @@ window.FOLDER_DESCRIPTIONS = {
     description: "손님"
   },
 
+  "HH/UH": {
+    title: "당신",
+    description: "해결사"
+  },
+
+  "HH/FA": {
+    title: "파티마",
+    description: "전당포 주인"
+  },
+
+  "HH/LK": {
+    title: "리케",
+    description: "바텐더"
+  },
+
   "DD": {
     title: "기타",
     description: "잡스러운 것들"
